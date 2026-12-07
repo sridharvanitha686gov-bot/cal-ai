@@ -1,0 +1,28 @@
+# Secrets and local runtime data never belong in an image
+.env
+.env.*
+!.env.example
+
+# Local development artefacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pytest_cache
+.coverage
+htmlcov/
+tests/
+instance/
+uploads/
+*.db
+*.sqlite
+*.sqlite3
+
+# Editors / OS
+.vscode/
+.idea/
+.git/
+.gitignore
+Thumbs.db
+desktop.ini
